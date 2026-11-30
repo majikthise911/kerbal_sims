@@ -1,0 +1,3 @@
+# Principia download: 169 MB, over GitHub's 100 MB limit. Re-download from bit.ly/lehmer.
+*.zip
+__pycache__/
